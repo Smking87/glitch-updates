@@ -1,16 +1,16 @@
 {
- "version": "1.44.0",
+ "version": "1.44.1",
  "minNative": 62,
  "maxNative": null,
- "url": "https://raw.githubusercontent.com/Smking87/glitch-updates/main/android/bundles/1.44.0.zip",
- "sha256": "54f3c2c89065e9d39e1c1f8beaff7d044da299836d86b99d7307a2847644152d",
- "sig": "MEQCIAyrwo7hxwP30y/V22dvgGUKXCIygFx/y9lxENHuhxTqAiBSIKCIoyWAoP97LCxE1JcsQcRkz44p9yTi/x3cZvn+Tg==",
- "size": 4309510,
+ "url": "https://raw.githubusercontent.com/Smking87/glitch-updates/main/android/bundles/1.44.1.zip",
+ "sha256": "c725a5385285edd323bb2c67a3d3b41b12e11eaf1a14dc5069dde447677d9118",
+ "sig": "MEYCIQDuYlVvVUJqEYw1hLk9Nn6QamHbjlsLWwEYZSoNo90rUwIhAOHasNA2ukWLFJnCtzoGd3ts0SuCzIrfR4UT72Y1rvSe",
+ "size": 4320426,
  "excluded": [
   "voice"
  ],
  "notes": {
-  "he": "חדש: כפתור לפרש חלום, בתפריט, בבוקר ועל כל חלום. ותיקונים קטנים.",
-  "en": "New: an Interpret a dream button in the menu, in the morning and on every dream. Plus small fixes."
+  "he": "תיקונים חשובים: ההקלטות נשמרות בבטחה, המתמלל מראה מה לא עובד, הודעת בוקר טוב נשלחת גם מהאפליקציה, וכפתורים שלא הגיבו.",
+  "en": "Important fixes: recordings are kept safely, dictation shows what is wrong, the good-morning note is also sent from the app, and buttons that did not respond."
  }
 }
