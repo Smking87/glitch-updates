@@ -1,16 +1,16 @@
 {
- "version": "1.44.1",
+ "version": "1.46.0",
  "minNative": 62,
  "maxNative": null,
- "url": "https://raw.githubusercontent.com/Smking87/glitch-updates/main/android/bundles/1.44.1.zip",
- "sha256": "c725a5385285edd323bb2c67a3d3b41b12e11eaf1a14dc5069dde447677d9118",
- "sig": "MEYCIQDuYlVvVUJqEYw1hLk9Nn6QamHbjlsLWwEYZSoNo90rUwIhAOHasNA2ukWLFJnCtzoGd3ts0SuCzIrfR4UT72Y1rvSe",
- "size": 4320426,
+ "url": "https://raw.githubusercontent.com/Smking87/glitch-updates/main/android/bundles/1.46.0.zip",
+ "sha256": "846b2bf4d43a499cce3b4b1d76bdd278addcf91a1c33228a2fd558e967edaa4e",
+ "sig": "MEUCIQD9ECG9utQCgfXJyNZ6AeptKnp1+wr3OS2zko+z81lf1gIgUzyboScB1YbBl0d8METU8fjo/3Gjcnn4QSC2tNSB4w0=",
+ "size": 4326224,
  "excluded": [
   "voice"
  ],
  "notes": {
-  "he": "תיקונים חשובים: ההקלטות נשמרות בבטחה, המתמלל מראה מה לא עובד, הודעת בוקר טוב נשלחת גם מהאפליקציה, וכפתורים שלא הגיבו.",
-  "en": "Important fixes: recordings are kept safely, dictation shows what is wrong, the good-morning note is also sent from the app, and buttons that did not respond."
+  "he": "מסלול אחד ברור לחלום צלול, ותפריט מסודר בלי כפילויות",
+  "en": "One clear path to a lucid dream, and a tidy menu without duplicates"
  }
 }
