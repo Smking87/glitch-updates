@@ -1,16 +1,16 @@
 {
- "version": "1.46.0",
+ "version": "1.49.0",
  "minNative": 62,
  "maxNative": null,
- "url": "https://raw.githubusercontent.com/Smking87/glitch-updates/main/android/bundles/1.46.0.zip",
- "sha256": "846b2bf4d43a499cce3b4b1d76bdd278addcf91a1c33228a2fd558e967edaa4e",
- "sig": "MEUCIQD9ECG9utQCgfXJyNZ6AeptKnp1+wr3OS2zko+z81lf1gIgUzyboScB1YbBl0d8METU8fjo/3Gjcnn4QSC2tNSB4w0=",
- "size": 4326224,
+ "url": "https://raw.githubusercontent.com/Smking87/glitch-updates/main/android/bundles/1.49.0.zip",
+ "sha256": "caf59562e9b2ea8352ca666a7ddceea3e6ba413fb23f72c5d610e6d7a12dfa7e",
+ "sig": "MEUCIQCJsPlmrTuE+Ux+HzIHuh2HDQ/JrG7qWnaJ3YvspaRprgIgGiwhoR+BgVij9YIIVDzRUWlO4Z36yPBYeFHS4fnTdUc=",
+ "size": 4364275,
  "excluded": [
   "voice"
  ],
  "notes": {
-  "he": "מסלול אחד ברור לחלום צלול, ותפריט מסודר בלי כפילויות",
-  "en": "One clear path to a lucid dream, and a tidy menu without duplicates"
+  "he": "חדש: מחילת הארנב, עולם של אור שצומח מהלילות ומהחלומות שלך. המדריך הקולי כבר לא נסגר באמצע, חמישה מסלולים במקום עומס, ופחות סוללה.",
+  "en": "New: The Rabbit Hole, a world of light that grows from your nights and dreams. The voice guide no longer closes in the middle, five tracks instead of clutter, and less battery use."
  }
 }
